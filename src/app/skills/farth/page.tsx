@@ -42,7 +42,7 @@ export default async function HomePage() {
       tp: 4,
       hit: 1,
       element: ["normal"],
-      type: "特技",
+      type: "地上",
       image: "/skills/farth-palm-strike.jpg",
     },
     {
@@ -54,7 +54,7 @@ export default async function HomePage() {
       tp: 6,
       hit: 3,
       element: ["normal"],
-      type: "特技",
+      type: "地上",
       image: "/skills/farth-triple-blossom.jpg",
     },
     {
@@ -66,7 +66,7 @@ export default async function HomePage() {
       tp: 8,
       hit: 6,
       element: ["normal"],
-      type: "特技",
+      type: "地上",
       image: "/skills/farth-sonic-first.jpg",
     },
     {
@@ -78,7 +78,7 @@ export default async function HomePage() {
       tp: 7,
       hit: 3,
       element: ["normal"],
-      type: "特技",
+      type: "対空",
       image: "/skills/farth-swallow-dance.jpg",
     },
     {
@@ -90,7 +90,7 @@ export default async function HomePage() {
       tp: 8,
       hit: 3,
       element: ["normal"],
-      type: "特技",
+      type: "空中",
       image: "/skills/farth-eagle-dive.jpg",
     },
     {
@@ -102,7 +102,7 @@ export default async function HomePage() {
       tp: 12,
       hit: 3,
       element: ["wind"],
-      type: "特技",
+      type: "対空",
       image: "/skills/farth-rising-dragon-strike.jpg",
     },
     {
@@ -114,7 +114,7 @@ export default async function HomePage() {
       tp: 12,
       hit: 4,
       element: ["normal"],
-      type: "特技",
+      type: "空中",
       image: "/skills/farth-death-blossom.jpg",
     },
     {
@@ -126,7 +126,7 @@ export default async function HomePage() {
       tp: 10,
       hit: 0,
       element: ["normal"],
-      type: "特技",
+      type: "地上",
       image: "/skills/farth-mirage.jpg",
     },
     {
@@ -138,7 +138,7 @@ export default async function HomePage() {
       tp: 12,
       hit: 2,
       element: ["normal"],
-      type: "特技",
+      type: "強打",
       image: "/skills/farth-twin-palm-strike.jpg",
     },
     {
@@ -151,7 +151,7 @@ export default async function HomePage() {
       tp: 13,
       hit: 4,
       element: ["normal"],
-      type: "特技",
+      type: "対空",
       image: "/skills/farth-super-swallow-dance.jpg",
     },
     {
@@ -164,7 +164,7 @@ export default async function HomePage() {
       tp: 18,
       hit: 11,
       element: ["normal"],
-      type: "特技",
+      type: "強打",
       image: "/skills/farth-double-sonic-fist.jpg",
     },
     {
@@ -177,7 +177,7 @@ export default async function HomePage() {
       tp: 20,
       hit: 4,
       element: ["normal"],
-      type: "特技",
+      type: "空中",
       image: "/skills/farth-eagle-rage.jpg",
     },
     {
@@ -190,7 +190,7 @@ export default async function HomePage() {
       tp: 20,
       hit: 4,
       element: ["normal"],
-      type: "特技",
+      type: "強打",
       image: "/skills/farth-chi.jpg",
     },
     {
@@ -203,7 +203,7 @@ export default async function HomePage() {
       tp: 60,
       hit: 21,
       element: ["fire"],
-      type: "特技",
+      type: "強打",
       image: "/skills/farth-fatal-fury.jpg",
     },
     {
