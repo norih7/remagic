@@ -187,7 +187,7 @@ export default async function HomePage() {
           </div>
           <div className="mb-8">
             <div className="mb-3">
-              <h3>インディグネイションの特殊演出</h3>
+              <h3>インディグネイションによる特殊撃破</h3>
               <Tag>おすすめ攻略法</Tag>
             </div>
             <ResponsiveImage src="/subevents/sekundes-buttle-triger.jpg" />
@@ -200,12 +200,27 @@ export default async function HomePage() {
               インディグネイションはキールとメルディでそれぞれ演出が用意されており、専用カットインがここだけで見れます。誰にインディグネイションを習得させるかは事前に調整しておきましょう。
             </Information>
           </div>
+        </Section>
+        <Section>
           <div className="mb-8">
-            <div className="mb-3">
-              <h3>攻略法</h3>
-            </div>
-            <p>準備中</p>
+            <SectionTitle>ゼクンドゥス攻略法</SectionTitle>
           </div>
+          <h3>準備、テクニック</h3>
+          <RoundedContainer title="リッドの操作">
+            <div className="pt-2">
+              ゼクンドゥスは雷属性の以外の物理攻撃はほとんどダメージが通らないためリッドの「雷神剣」系統の技をセットしましょう。雷神剣
+              →
+              雷神双破斬の連携をメインで使っていきます。ただしダメージを与えるというよりもゼクンドゥスの足止めに専念します。
+            </div>
+            <div className="pt-4">
+              またゼクンドゥスに対してパーティメンバが1方向に集まらないように操作キャラを動かします。常にゼクンドゥスを挟むように意識してください。
+            </div>
+          </RoundedContainer>
+          <RoundedContainer title="効率よくダメージを与える方法">
+            <div className="pt-2">
+              ゼクンドゥスにダメージを与えるには晶霊術とフォッグの特技が有効です。特にフォッグの「アクアスパイラル」はゼクンドゥスの足止めにも有用で2000ダメージ以上を期待できます。ミスティシンボルを装備させ、ショートカットでアクアスパイラルを連発させるのはおすすめテクニックです。
+            </div>
+          </RoundedContainer>
         </Section>
       </article>
     </Main>

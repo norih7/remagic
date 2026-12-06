@@ -8,7 +8,7 @@ import {
 
 export const dynamic = "force-static";
 
-const SITE_URL = "https://remagic.pages.dev";
+const SITE_URL = "https://remagic.brclover.com";
 const FEED_URL = SITE_URL + "/rss.xml";
 const SITE_TITLE = "RE:MAGIC - テイルズオブエターニア攻略";
 const SITE_DESCRIPTION =

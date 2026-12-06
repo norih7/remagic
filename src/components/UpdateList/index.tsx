@@ -3,6 +3,15 @@ type Props = {};
 
 const update = [
   {
+    date: "2026/12/05",
+    update: (
+      <>
+        <Link href="/subevents/sekundes">ゼクンドゥス</Link>
+        をアップデート。攻略法を掲載しました。
+      </>
+    ),
+  },
+  {
     date: "2026/11/11",
     update: (
       <>

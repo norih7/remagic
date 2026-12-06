@@ -30,6 +30,6 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: "https://remagic.pages.dev/sitemap.xml",
+    sitemap: "https://remagic.brclover.com/sitemap.xml",
   };
 }

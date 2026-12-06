@@ -1,6 +1,6 @@
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
-  siteUrl: "https://remagic.pages.dev",
+  siteUrl: "https://remagic.brclover.com",
   generateRobotsTxt: false,
   outDir: "out",
   exclude: [

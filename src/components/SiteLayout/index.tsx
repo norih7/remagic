@@ -107,7 +107,7 @@ export default function SiteLayout({
   return (
     <>
       <header className={`${styles.header}`}>
-        <div className={`${styles.headerInner} px-4 pt-0.5 pb-1`}>
+        <div className={`${styles.headerInner} px-4 pt-1.5 pb-2`}>
           <div className="flex justify-between items-center ">
             <h1 className="text-lg font-bold tracking-tight">
               <a href="/">
@@ -121,11 +121,7 @@ export default function SiteLayout({
             </h1>
             <MenuButton />
           </div>
-          <div>
-            <span className="relative text-xs text-gray-700">
-              テイルズオブエターニア リマスター完全攻略ガイド
-            </span>
-          </div>
+          <div></div>
         </div>
       </header>
 
