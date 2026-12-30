@@ -26,7 +26,6 @@ import {
 import { RiHomeSmileFill } from "react-icons/ri";
 import Link from "next/link";
 import { ReactNode } from "react";
-import Search from "@/components/Search";
 
 export default function SiteLayout({
   children,
@@ -108,7 +107,7 @@ export default function SiteLayout({
   return (
     <>
       <header className={`${styles.header}`}>
-        <div className={`${styles.headerInner} px-4 py-3`}>
+        <div className={`${styles.headerInner} px-4 py-2`}>
           <div className="flex justify-between items-center gap-x-2">
             <div className="flex items-center gap-x-2">
               <h1 className="text-lg font-bold tracking-tight">
@@ -121,7 +120,6 @@ export default function SiteLayout({
                   />
                 </a>
               </h1>
-              <div>{/* <Search /> */}</div>
             </div>
             <MenuButton />
           </div>
