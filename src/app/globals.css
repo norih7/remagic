@@ -382,32 +382,18 @@ strong {
   --sidebar-ring: oklch(0.556 0 0);
 }
 
-.pagefind-ui__search-input {
-  font-size: 0.8rem !important;
-  /* スマホでの入力時自動ズームを防ぐ */
-  -webkit-text-size-adjust: 100% !important;
-  text-size-adjust: 100% !important;
-}
-
-@media screen and (max-width: 768px) {
-  .pagefind-ui__search-input {
-    /* ブラウザに「14px」と認識させて自動ズームを阻止する */
-    font-size: 14px !important;
-
-    /* 見た目が大きくなりすぎないように、全体を0.8倍に縮小する */
-    transform: scale(0.8);
-    transform-origin: left center;
-  }
-}
-
-.pagefind-ui__result-thumb {
-  display: none !important;
-}
-
+/* ベース指定（メディアクエリより前に置く） */
 .pagefind-ui__search-input {
   height: 32px !important;
   padding: 1px 8px !important;
   font-size: 14px !important;
+  touch-action: manipulation;
+  -webkit-text-size-adjust: 100% !important;
+  text-size-adjust: 100% !important;
+}
+
+.pagefind-ui__result-thumb {
+  display: none !important;
 }
 
 .pagefind-ui__search-clear {
@@ -423,11 +409,27 @@ strong {
   width: 350px !important;
   left: -170px !important;
   z-index: 999 !important;
-  max-height: 400px !important; /* お好みの高さ */
-  overflow-y: auto !important; /* スクロール有効化 */
-  border: 1px solid #bbb !important; /* 枠線 */
-  border-radius: 8px !important; /* 角丸 */
-  padding: 12px !important; /* 内側余白 */
-  margin-top: 25px !important; /* 検索バーとの間隔 */
-  background-color: #ffffff !important; /* 背景色 */
+  max-height: 400px !important;
+  overflow-y: auto !important;
+  border: 1px solid #bbb !important;
+  border-radius: 8px !important;
+  padding: 12px !important;
+  margin-top: 25px !important;
+  background-color: #ffffff !important;
+}
+
+/* スマホ時：自動ズーム回避のため 16px 以上を最優先で適用 */
+@media screen and (max-width: 768px) {
+  .pagefind-ui__search-input {
+    font-size: 16px !important;
+    height: 36px !important;
+    padding: 4px 10px !important;
+    transform: none !important;
+  }
+
+  .pagefind-ui__results-area {
+    width: min(350px, calc(100vw - 24px)) !important;
+    left: auto !important;
+    right: 0 !important;
+  }
 }
