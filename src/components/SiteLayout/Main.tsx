@@ -14,7 +14,7 @@ import Menu from "./Menu";
 import TimeLimitIcon from "@/components/Icons/TimeLimitIcon";
 import SkillIcon from "@/components/Icons/SkillIcon";
 import KeyItemIcon from "@/components/Icons/KeyItemIcon";
-
+import Search from "@/components/Search";
 type Props = {
   type?: string;
   title: string;
@@ -91,6 +91,9 @@ const Main = ({ title, type, children }: Props) => {
         </aside>
 
         <main id="main-content" className={`${styles.main} px-4`}>
+          <div className="mb-4">
+            <Search />
+          </div>
           {/* <div className="p-4 bg-gray- border border-gray-400 rounded-xl mb-8">
             Adsense
           </div> */}

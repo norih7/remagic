@@ -385,7 +385,7 @@ strong {
 /* ベース指定（メディアクエリより前に置く） */
 .pagefind-ui__search-input {
   height: 32px !important;
-  padding: 1px 8px !important;
+  padding: 0 4px !important;
   font-size: 14px !important;
   touch-action: manipulation;
   -webkit-text-size-adjust: 100% !important;
@@ -406,8 +406,6 @@ strong {
 
 .pagefind-ui__results-area {
   position: absolute !important;
-  width: 350px !important;
-  left: -170px !important;
   z-index: 999 !important;
   max-height: 400px !important;
   overflow-y: auto !important;
