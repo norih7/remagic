@@ -47,7 +47,6 @@ export default async function HomePage() {
           <ToC list={toc} />
         </Section>
 
-
         <Section>
           <SectionTitle id="tp-reduction">{toc["tp-reduction"]}</SectionTitle>
           <p>装備すると術技の消費TPを「2/3」または「1/2」にする装備品です</p>
@@ -56,8 +55,8 @@ export default async function HomePage() {
               <div className="mr-3">
                 <Image
                   src="/icons/item-70.jpg"
-                  width={50}
-                  height={50}
+                  width={55}
+                  height={55}
                   alt=""
                   className="rounded-md"
                 />
@@ -87,8 +86,8 @@ export default async function HomePage() {
               <div className="mr-3">
                 <Image
                   src="/icons/item-297.jpg"
-                  width={50}
-                  height={50}
+                  width={55}
+                  height={55}
                   alt=""
                   className="rounded-md"
                 />
@@ -119,8 +118,8 @@ export default async function HomePage() {
               <div className="mr-3">
                 <Image
                   src="/icons/item-264.jpg"
-                  width={50}
-                  height={50}
+                  width={55}
+                  height={55}
                   alt=""
                   className="rounded-md"
                 />
@@ -166,8 +165,8 @@ export default async function HomePage() {
               <div className="mr-3">
                 <Image
                   src="/icons/item-68.jpg"
-                  width={50}
-                  height={50}
+                  width={55}
+                  height={55}
                   alt=""
                   className="rounded-md"
                 />
@@ -197,8 +196,8 @@ export default async function HomePage() {
               <div className="mr-3">
                 <Image
                   src="/icons/item-298.jpg"
-                  width={50}
-                  height={50}
+                  width={55}
+                  height={55}
                   alt=""
                   className="rounded-md"
                 />
@@ -229,8 +228,8 @@ export default async function HomePage() {
               <div className="mr-3">
                 <Image
                   src="/icons/item-240.jpg"
-                  width={50}
-                  height={50}
+                  width={55}
+                  height={55}
                   alt=""
                   className="rounded-md"
                 />
@@ -268,8 +267,8 @@ export default async function HomePage() {
               <div className="mr-3">
                 <Image
                   src="/icons/item-253.jpg"
-                  width={50}
-                  height={50}
+                  width={55}
+                  height={55}
                   alt=""
                   className="rounded-md"
                 />

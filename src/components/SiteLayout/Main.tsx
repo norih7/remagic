@@ -26,8 +26,8 @@ const Main = ({ title, type, children }: Props) => {
   const category = useCategory();
   const test =
     pathname === "/" ? (
-      <p className="mb-2 text-xs text-slate-800">
-        RE:MAGIC リマスター版対応の完全攻略データ
+      <p className="mb-1 text-xs text-slate-800">
+        RE:MAGIC リマスター版の完全攻略データ
       </p>
     ) : (
       <Breadcrumb category={category} pageTitle={title} />
@@ -51,7 +51,7 @@ const Main = ({ title, type, children }: Props) => {
 
     return (
       <li
-        className={`pt-1 pb-0.5 text-center text-xs whitespace-nowrap hover:text-slate-400 !border-b-2 border-gray-300 w-auto ${activeClass}`}
+        className={`pt-1 pb-1 text-center text-xs whitespace-nowrap hover:text-slate-400 !border-b-2 border-gray-300 w-auto ${activeClass}`}
         key={index}
       >
         <Link href={`/${key}`} className="block">
@@ -64,7 +64,7 @@ const Main = ({ title, type, children }: Props) => {
     <>
       <div className={styles.pageTitleArea}>
         <div className={`${styles.pageTitleInner} px-4 py-2.5`}>
-          {test}
+          <div className="border-b border-[#e0d9d3] mb-2">{test}</div>
           <h2 className="text-lg font-bold text-slate-800 leading-none flex items-center">
             {type === "time-limit" ? (
               <TimeLimitIcon />
