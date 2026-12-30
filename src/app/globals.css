@@ -383,7 +383,7 @@ strong {
 }
 
 .pagefind-ui__search-input {
-  font-size: 0.8rem !important;
+  font-size: 14px !important;
   /* スマホでの入力時自動ズームを防ぐ */
   -webkit-text-size-adjust: 100% !important;
   text-size-adjust: 100% !important;
