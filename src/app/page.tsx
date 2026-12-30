@@ -66,8 +66,6 @@ export default async function HomePage() {
   return (
     <Main title={subTitle}>
       <article>
-        <Search />
-
         <div className="mb-12">
           <h2 className="text-lg font-bold mb-2 !border-none">
             テイルズオブエターニア攻略

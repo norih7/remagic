@@ -8,9 +8,19 @@ declare global {
       element: string;
       showSubResults?: boolean;
       highlightParam?: string;
+      processTerm?: (term: string) => string; // 型定義を追加
     }) => void;
   }
 }
+
+// 漢字や1文字の助詞はそのまま残し、2文字以上のひらがな・カタカナをカタカナに統一する関数
+const normalizeToKatakana = (term: string): string => {
+  return term.replace(/[\u3041-\u3096\u30a1-\u30f6]{2,}/g, (match) =>
+    match.replace(/[\u3041-\u3096]/g, (char) =>
+      String.fromCharCode(char.charCodeAt(0) + 0x60),
+    ),
+  );
+};
 
 export default function Search() {
   const [isLoaded, setIsLoaded] = useState(false);
@@ -29,6 +39,7 @@ export default function Search() {
             element: "#search",
             showSubResults: true,
             highlightParam: "highlight",
+            processTerm: normalizeToKatakana, // ここで正規化関数を指定
           });
         }
         if (isMounted) setIsLoaded(true);
@@ -91,7 +102,7 @@ export default function Search() {
   }, []);
 
   return (
-    <div className="w-full max-w-2xl mx-auto mb-6">
+    <div className="w-full max-w-2xl mx-auto">
       {/* Pagefind UI が描画されるターゲット要素 */}
       <div id="search" className="pagefind-ui"></div>
 
@@ -100,10 +111,8 @@ export default function Search() {
       )}
 
       {isDevMode && (
-        <div className="p-4 text-sm text-amber-700 bg-amber-50 rounded-lg">
-          開発環境（npm run
-          dev）のため、Pagefindのインデックスがありません。検索機能を確認するには{" "}
-          <code>npm run build && npm start</code> を実行してください。
+        <div className="p-2 text-xs text-amber-700 bg-white border border-gray-300 rounded-lg">
+          <code>npm run build && npx serve out</code>
         </div>
       )}
     </div>

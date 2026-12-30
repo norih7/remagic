@@ -404,12 +404,30 @@ strong {
   display: none !important;
 }
 
+.pagefind-ui__search-input {
+  height: 32px !important;
+  padding: 1px 8px !important;
+  font-size: 0.8em !important;
+}
+
+.pagefind-ui__search-clear {
+  height: 26px !important;
+}
+
+.pagefind-ui__form::before {
+  display: none !important;
+}
+
 .pagefind-ui__results-area {
+  position: absolute !important;
+  width: 350px !important;
+  left: -180px !important;
+  z-index: 999 !important;
   max-height: 400px !important; /* お好みの高さ */
   overflow-y: auto !important; /* スクロール有効化 */
   border: 1px solid #bbb !important; /* 枠線 */
   border-radius: 8px !important; /* 角丸 */
   padding: 12px !important; /* 内側余白 */
-  margin-top: 12px !important; /* 検索バーとの間隔 */
+  margin-top: 25px !important; /* 検索バーとの間隔 */
   background-color: #ffffff !important; /* 背景色 */
 }

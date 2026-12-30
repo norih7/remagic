@@ -36,7 +36,7 @@ const ContentLinks = (props: Props) => {
           item.desc === "" ? (
             item.desc
           ) : (
-            <p className="flex-grow text-slate-800">{item.desc}</p>
+            <div className="flex-grow text-slate-800">{item.desc}</div>
           );
         return (
           <Link
