@@ -391,8 +391,8 @@ strong {
 
 @media screen and (max-width: 768px) {
   .pagefind-ui__search-input {
-    /* ブラウザに「16px」と認識させて自動ズームを阻止する */
-    font-size: 16px !important;
+    /* ブラウザに「14px」と認識させて自動ズームを阻止する */
+    font-size: 14px !important;
 
     /* 見た目が大きくなりすぎないように、全体を0.8倍に縮小する */
     transform: scale(0.8);
@@ -407,7 +407,7 @@ strong {
 .pagefind-ui__search-input {
   height: 32px !important;
   padding: 1px 8px !important;
-  font-size: 0.8em !important;
+  font-size: 14px !important;
 }
 
 .pagefind-ui__search-clear {
@@ -421,7 +421,7 @@ strong {
 .pagefind-ui__results-area {
   position: absolute !important;
   width: 350px !important;
-  left: -180px !important;
+  left: -170px !important;
   z-index: 999 !important;
   max-height: 400px !important; /* お好みの高さ */
   overflow-y: auto !important; /* スクロール有効化 */

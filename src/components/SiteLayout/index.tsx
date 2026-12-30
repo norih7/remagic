@@ -110,7 +110,7 @@ export default function SiteLayout({
       <header className={`${styles.header}`}>
         <div className={`${styles.headerInner} px-4 py-3`}>
           <div className="flex justify-between items-center gap-x-4">
-            <div className="flex items-center gap-x-4">
+            <div className="flex items-center gap-x-3">
               <h1 className="text-lg font-bold tracking-tight">
                 <a href="/">
                   <Image
