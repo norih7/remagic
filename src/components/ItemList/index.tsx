@@ -6,6 +6,7 @@ import RoundedItem from "@/components/RoundedItem";
 import Tag from "@/components/Tag";
 import Link from "next/link";
 import Elements from "@/components/Elements";
+import Image from "next/image";
 
 type Props = {
   data: Item[];
@@ -26,7 +27,7 @@ const ItemList = (props: Props) => {
   const { data } = props;
   const sort = data.sort((a, b) => Number(a.sell) - Number(b.sell));
   return sort.map((item, index) => {
-    const { id, name, effect, isBuy, isDrop, special, type } = item;
+    const { id, name, effect, isBuy, isDrop, special, type, image } = item;
     const element = (item.element as string) === "" ? "normal" : item.element;
     const shopBuy = isBuy ? "購入可能" : "宝箱から入手";
     const tagList = createTagList(item);
@@ -41,24 +42,40 @@ const ItemList = (props: Props) => {
       <Link href={`/systems/item/${id}`} key={index} className="group block">
         <RoundedContainer className="">
           <div className="flex">
-            <h3 className="text-base font-bold flex-1">{name}</h3>
             <div>
-              <span
-                className="inline-flex items-center gap-1 rounded-xl bg-slate-200 px-3 py-1
+              {image && (
+                <>
+                  <Image
+                    src={`/icons/${image}`}
+                    width={55}
+                    height={55}
+                    alt=""
+                    className="rounded-md mr-3"
+                  />
+                </>
+              )}
+            </div>
+            <div className="flex-1">
+              <div className="flex">
+                <h3 className="text-base font-bold flex-1">{name}</h3>
+                <div>
+                  <span
+                    className="inline-flex items-center gap-1 rounded-xl bg-slate-200 px-3 py-1
                    text-xs font-bold text-slate-400 transition
                    group-hover:bg-blue-500 group-hover:text-white"
-              >
-                詳細を見る
-              </span>
+                  >
+                    詳細を見る
+                  </span>
+                </div>
+              </div>
+              <div className="flex flex-wrap items-center gap-1 mb-2">
+                <RoundedInlineList title="入手">
+                  <div className="">{tagList.join("/")}</div>
+                </RoundedInlineList>
+                {elements}
+              </div>
             </div>
           </div>
-          <div className="flex flex-wrap items-center gap-1 mb-2">
-            <RoundedInlineList title="入手">
-              <div className="">{tagList.join("/")}</div>
-            </RoundedInlineList>
-            {elements}
-          </div>
-
           <RoundedItem title="効果/説明">
             <div className="flex py-1">
               <div className="flex-1">

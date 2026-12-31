@@ -26,6 +26,7 @@ export type Item = {
   buy: number | "-";
   sell: number | "-";
   description: string;
+  image?: string;
   special: string;
   element: keyof typeof elementMap;
 };
