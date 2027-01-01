@@ -4,7 +4,7 @@
     "locationId": 1,
     "locationName": "ラシュアン",
     "recipeId": 1,
-    "recipeName": "サンドイッチ",
+    "recipeName": 2,
     "remarks": "民家 ブタの貯金箱"
   },
   {
@@ -12,7 +12,7 @@
     "locationId": 1,
     "locationName": "ラシュアン",
     "recipeId": 2,
-    "recipeName": "オムライス",
+    "recipeName": 11,
     "remarks": "道具屋にある安全ヘルメット"
   },
   {
@@ -20,7 +20,7 @@
     "locationId": 3,
     "locationName": "レグルス道場",
     "recipeId": 3,
-    "recipeName": "にくなべ",
+    "recipeName": 9,
     "remarks": "宿屋2F やかん"
   },
   {
@@ -28,7 +28,7 @@
     "locationId": 4,
     "locationName": "学問の町ミンツ",
     "recipeId": 4,
-    "recipeName": "ハンバーガー",
+    "recipeName": 1,
     "remarks": "食品店 ピンク色の花"
   },
   {
@@ -36,7 +36,7 @@
     "locationId": 8,
     "locationName": "木陰の村モルル",
     "recipeId": 5,
-    "recipeName": "フルーツジュース",
+    "recipeName": 4,
     "remarks": "マゼットの家 2階にある宝箱"
   },
   {
@@ -44,7 +44,7 @@
     "locationId": 8,
     "locationName": "木陰の村モルル",
     "recipeId": 6,
-    "recipeName": "やさいサラダ",
+    "recipeName": 5,
     "remarks": "モルル 食材屋にあるかぼちゃ"
   },
   {
@@ -52,7 +52,7 @@
     "locationId": 12,
     "locationName": "インフェリア港",
     "recipeId": 7,
-    "recipeName": "さかななべ",
+    "recipeName": 10,
     "remarks": "船具屋にあるいかり"
   },
   {
@@ -60,7 +60,7 @@
     "locationId": 13,
     "locationName": "バロール港",
     "recipeId": 8,
-    "recipeName": "いかリング",
+    "recipeName": 7,
     "remarks": "バロール港 / 船着き場階段下りた先の木箱"
   },
   {
@@ -68,7 +68,7 @@
     "locationId": 14,
     "locationName": "バロールの町",
     "recipeId": 9,
-    "recipeName": "ステーキ",
+    "recipeName": 8,
     "remarks": "バロールの町 / 酒屋の2Fテラスにいる酔っぱらい"
   },
   {
@@ -76,7 +76,7 @@
     "locationId": 14,
     "locationName": "バロールの町",
     "recipeId": 10,
-    "recipeName": "グラタン",
+    "recipeName": 12,
     "remarks": "バロールの町 / 宿屋の寝室にあるクローゼット"
   },
   {
@@ -84,7 +84,7 @@
     "locationId": 16,
     "locationName": "シャンバール",
     "recipeId": 11,
-    "recipeName": "カルボナーラ",
+    "recipeName": 13,
     "remarks": "宿屋 右奥にあるベッド"
   },
   {
@@ -92,7 +92,7 @@
     "locationId": 19,
     "locationName": "アイメンの町",
     "recipeId": 12,
-    "recipeName": "ザラメライス",
+    "recipeName": 27,
     "remarks": "メルディの家1Fにあるロボット"
   },
   {
@@ -100,7 +100,7 @@
     "locationId": 19,
     "locationName": "アイメンの町",
     "recipeId": 13,
-    "recipeName": "あまにんどうふ",
+    "recipeName": 18,
     "remarks": "図書館に広げてある本"
   },
   {
@@ -108,7 +108,7 @@
     "locationId": 23,
     "locationName": "チャットの小屋",
     "recipeId": 15,
-    "recipeName": "ミツラーメン",
+    "recipeName": 15,
     "remarks": "休憩室の時計"
   },
   {
@@ -116,7 +116,7 @@
     "locationId": 24,
     "locationName": "港町ペイルティ",
     "recipeId": 16,
-    "recipeName": "エビチリリリ",
+    "recipeName": 19,
     "remarks": "食材店 カウンター前のタル"
   },
   {
@@ -124,7 +124,7 @@
     "locationId": 27,
     "locationName": "ティンシア",
     "recipeId": 17,
-    "recipeName": "おこげサンド",
+    "recipeName": 16,
     "remarks": "船具屋のミアキス像"
   },
   {
@@ -132,7 +132,7 @@
     "locationId": 27,
     "locationName": "ティンシア",
     "recipeId": 18,
-    "recipeName": "スイートパフェ",
+    "recipeName": 20,
     "remarks": "ホテルロビーにある鳥の石像"
   },
   {
@@ -140,7 +140,7 @@
     "locationId": 16,
     "locationName": "シャンバール",
     "recipeId": 19,
-    "recipeName": "ペスカトーレ",
+    "recipeName": 3,
     "remarks": "ビストロシャンバール1F 左手側にあるワイン瓶"
   },
   {
@@ -148,7 +148,7 @@
     "locationId": 11,
     "locationName": "王都インフェリア",
     "recipeId": 20,
-    "recipeName": "ふわふわケーキ",
+    "recipeName": 6,
     "remarks": "王都インフェリア 国立劇場にある植木"
   },
   {
@@ -156,7 +156,7 @@
     "locationId": 11,
     "locationName": "王都インフェリア",
     "recipeId": 21,
-    "recipeName": "クリームシチュー",
+    "recipeName": 14,
     "remarks": "ホテル2階にある植木のとなりにある変な置物"
   },
   {
@@ -164,7 +164,7 @@
     "locationId": 60,
     "locationName": "港町ペイルティ（氷解後）",
     "recipeId": 22,
-    "recipeName": "ひやピリちゅうか",
+    "recipeName": 17,
     "remarks": "解凍後の池に端いるお地蔵様"
   },
   {
@@ -172,7 +172,7 @@
     "locationId": 21,
     "locationName": "ルイシカ",
     "recipeId": 23,
-    "recipeName": "ホットボルシチ",
+    "recipeName": 21,
     "remarks": "入ってから2つめのフロアにある倒れたバスケット"
   },
   {
@@ -180,7 +180,7 @@
     "locationId": 21,
     "locationName": "ルイシカ",
     "recipeId": 24,
-    "recipeName": "にがりマーボー",
+    "recipeName": 22,
     "remarks": "奥の廃墟2階 寝室ある緑色の置物"
   },
   {
@@ -188,7 +188,7 @@
     "locationId": 45,
     "locationName": "ジイニ",
     "recipeId": 25,
-    "recipeName": "からおでん",
+    "recipeName": 23,
     "remarks": "カジノにあるスロット"
   },
   {
@@ -196,7 +196,7 @@
     "locationId": 45,
     "locationName": "ジイニ",
     "recipeId": 26,
-    "recipeName": "ぴりじゃが",
+    "recipeName": 24,
     "remarks": "オークション会場左奥のカーテン"
   },
   {
@@ -204,7 +204,7 @@
     "locationId": 24,
     "locationName": "港町ペイルティ",
     "recipeId": 27,
-    "recipeName": "しぶずし",
+    "recipeName": 25,
     "remarks": "宿屋2階にある雪だるま"
   },
   {
@@ -212,7 +212,7 @@
     "locationId": 45,
     "locationName": "ジイニ",
     "recipeId": 28,
-    "recipeName": "しゃくねつカレー",
+    "recipeName": 26,
     "remarks": "本屋にいるカエル"
   },
   {

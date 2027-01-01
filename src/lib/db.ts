@@ -122,6 +122,7 @@ export type Recipes = {
   world: "inferior" | "celestia" | "other";
   effect: string;
   description: string;
+  image?: string;
 };
 export async function getRecipesData(): Promise<Recipes[]> {
   // ここで compiledData を一度 unknown にしてから、Item[] にキャストします
