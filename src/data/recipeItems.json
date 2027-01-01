@@ -2,1022 +2,1022 @@
   {
     "id": 1,
     "recipeId": 1,
-    "recipeName": "サンドイッチ",
+    "recipeName": 2,
     "itemId": 130,
     "ItemName": "ブレッド"
   },
   {
     "id": 2,
     "recipeId": 1,
-    "recipeName": "サンドイッチ",
+    "recipeName": 2,
     "itemId": 133,
     "ItemName": "チーズ"
   },
   {
     "id": 3,
     "recipeId": 1,
-    "recipeName": "サンドイッチ",
+    "recipeName": 2,
     "itemId": 132,
     "ItemName": "レタス"
   },
   {
     "id": 4,
     "recipeId": 2,
-    "recipeName": "オムライス",
+    "recipeName": 11,
     "itemId": 148,
     "ItemName": "ライス"
   },
   {
     "id": 5,
     "recipeId": 2,
-    "recipeName": "オムライス",
+    "recipeName": 11,
     "itemId": 149,
     "ItemName": "たまご"
   },
   {
     "id": 6,
     "recipeId": 2,
-    "recipeName": "オムライス",
+    "recipeName": 11,
     "itemId": 150,
     "ItemName": "たまねぎ"
   },
   {
     "id": 7,
     "recipeId": 9,
-    "recipeName": "ステーキ",
+    "recipeName": 8,
     "itemId": 131,
     "ItemName": "ベアのにく"
   },
   {
     "id": 8,
     "recipeId": 9,
-    "recipeName": "ステーキ",
+    "recipeName": 8,
     "itemId": 144,
     "ItemName": "ポテト"
   },
   {
     "id": 9,
     "recipeId": 9,
-    "recipeName": "ステーキ",
+    "recipeName": 8,
     "itemId": 145,
     "ItemName": "にんじん"
   },
   {
     "id": 10,
     "recipeId": 3,
-    "recipeName": "にくなべ",
+    "recipeName": 9,
     "itemId": 131,
     "ItemName": "ベアのにく"
   },
   {
     "id": 11,
     "recipeId": 3,
-    "recipeName": "にくなべ",
+    "recipeName": 9,
     "itemId": 145,
     "ItemName": "にんじん"
   },
   {
     "id": 12,
     "recipeId": 3,
-    "recipeName": "にくなべ",
+    "recipeName": 9,
     "itemId": 143,
     "ItemName": "キャベツ"
   },
   {
     "id": 13,
     "recipeId": 4,
-    "recipeName": "ハンバーガー",
+    "recipeName": 1,
     "itemId": 131,
     "ItemName": "ベアのにく"
   },
   {
     "id": 14,
     "recipeId": 4,
-    "recipeName": "ハンバーガー",
+    "recipeName": 1,
     "itemId": 130,
     "ItemName": "ブレッド"
   },
   {
     "id": 15,
     "recipeId": 4,
-    "recipeName": "ハンバーガー",
+    "recipeName": 1,
     "itemId": 132,
     "ItemName": "レタス"
   },
   {
     "id": 16,
     "recipeId": 5,
-    "recipeName": "フルーツジュース",
+    "recipeName": 4,
     "itemId": 138,
     "ItemName": "キルマフルーツ"
   },
   {
     "id": 17,
     "recipeId": 5,
-    "recipeName": "フルーツジュース",
+    "recipeName": 4,
     "itemId": 139,
     "ItemName": "レモン"
   },
   {
     "id": 18,
     "recipeId": 5,
-    "recipeName": "フルーツジュース",
+    "recipeName": 4,
     "itemId": 140,
     "ItemName": "いちご"
   },
   {
     "id": 19,
     "recipeId": 6,
-    "recipeName": "やさいサラダ",
+    "recipeName": 5,
     "itemId": 132,
     "ItemName": "レタス"
   },
   {
     "id": 20,
     "recipeId": 6,
-    "recipeName": "やさいサラダ",
+    "recipeName": 5,
     "itemId": 141,
     "ItemName": "きゅうり"
   },
   {
     "id": 21,
     "recipeId": 6,
-    "recipeName": "やさいサラダ",
+    "recipeName": 5,
     "itemId": 137,
     "ItemName": "トマト"
   },
   {
     "id": 22,
     "recipeId": 7,
-    "recipeName": "さかななべ",
+    "recipeName": 10,
     "itemId": 136,
     "ItemName": "いか"
   },
   {
     "id": 23,
     "recipeId": 7,
-    "recipeName": "さかななべ",
+    "recipeName": 10,
     "itemId": 146,
     "ItemName": "まぐろ"
   },
   {
     "id": 24,
     "recipeId": 7,
-    "recipeName": "さかななべ",
+    "recipeName": 10,
     "itemId": 143,
     "ItemName": "キャベツ"
   },
   {
     "id": 25,
     "recipeId": 7,
-    "recipeName": "さかななべ",
+    "recipeName": 10,
     "itemId": 147,
     "ItemName": "だいこん"
   },
   {
     "id": 26,
     "recipeId": 8,
-    "recipeName": "いかリング",
+    "recipeName": 7,
     "itemId": 136,
     "ItemName": "いか"
   },
   {
     "id": 27,
     "recipeId": 8,
-    "recipeName": "いかリング",
+    "recipeName": 7,
     "itemId": 143,
     "ItemName": "キャベツ"
   },
   {
     "id": 28,
     "recipeId": 8,
-    "recipeName": "いかリング",
+    "recipeName": 7,
     "itemId": 139,
     "ItemName": "レモン"
   },
   {
     "id": 29,
     "recipeId": 10,
-    "recipeName": "グラタン",
+    "recipeName": 12,
     "itemId": 142,
     "ItemName": "ミルク"
   },
   {
     "id": 30,
     "recipeId": 10,
-    "recipeName": "グラタン",
+    "recipeName": 12,
     "itemId": 135,
     "ItemName": "エビ"
   },
   {
     "id": 31,
     "recipeId": 10,
-    "recipeName": "グラタン",
+    "recipeName": 12,
     "itemId": 133,
     "ItemName": "チーズ"
   },
   {
     "id": 32,
     "recipeId": 11,
-    "recipeName": "カルボナーラ",
+    "recipeName": 13,
     "itemId": 134,
     "ItemName": "パスタ"
   },
   {
     "id": 33,
     "recipeId": 11,
-    "recipeName": "カルボナーラ",
+    "recipeName": 13,
     "itemId": 149,
     "ItemName": "たまご"
   },
   {
     "id": 34,
     "recipeId": 11,
-    "recipeName": "カルボナーラ",
+    "recipeName": 13,
     "itemId": 133,
     "ItemName": "チーズ"
   },
   {
     "id": 35,
     "recipeId": 11,
-    "recipeName": "カルボナーラ",
+    "recipeName": 13,
     "itemId": 142,
     "ItemName": "ミルク"
   },
   {
     "id": 36,
     "recipeId": 11,
-    "recipeName": "カルボナーラ",
+    "recipeName": 13,
     "itemId": 131,
     "ItemName": "ベアのにく"
   },
   {
     "id": 37,
     "recipeId": 12,
-    "recipeName": "ザラメライス",
+    "recipeName": 27,
     "itemId": 153,
     "ItemName": "タスクのにく"
   },
   {
     "id": "",
     "recipeId": 12,
-    "recipeName": "ザラメライス",
+    "recipeName": 27,
     "itemId": 137,
     "ItemName": "トマト"
   },
   {
     "id": "",
     "recipeId": 12,
-    "recipeName": "ザラメライス",
+    "recipeName": 27,
     "itemId": 150,
     "ItemName": "たまねぎ"
   },
   {
     "id": "",
     "recipeId": 12,
-    "recipeName": "ザラメライス",
+    "recipeName": 27,
     "itemId": 148,
     "ItemName": "ライス"
   },
   {
     "id": "",
     "recipeId": 12,
-    "recipeName": "ザラメライス",
+    "recipeName": 27,
     "itemId": 152,
     "ItemName": "ホワイトソディ"
   },
   {
     "id": "",
     "recipeId": 13,
-    "recipeName": "あまにんどうふ",
+    "recipeName": 18,
     "itemId": 142,
     "ItemName": "ミルク"
   },
   {
     "id": "",
     "recipeId": 13,
-    "recipeName": "あまにんどうふ",
+    "recipeName": 18,
     "itemId": 156,
     "ItemName": "アマンゴ"
   },
   {
     "id": "",
     "recipeId": 13,
-    "recipeName": "あまにんどうふ",
+    "recipeName": 18,
     "itemId": 157,
     "ItemName": "バナナ"
   },
   {
     "id": "",
     "recipeId": 13,
-    "recipeName": "あまにんどうふ",
+    "recipeName": 18,
     "itemId": 152,
     "ItemName": "ホワイトソディ"
   },
   {
     "id": "",
     "recipeId": 24,
-    "recipeName": "にがりマーボー",
+    "recipeName": 22,
     "itemId": 160,
     "ItemName": "とうふ"
   },
   {
     "id": "",
     "recipeId": 24,
-    "recipeName": "にがりマーボー",
+    "recipeName": 22,
     "itemId": 153,
     "ItemName": "タスクのにく"
   },
   {
     "id": "",
     "recipeId": 24,
-    "recipeName": "にがりマーボー",
+    "recipeName": 22,
     "itemId": 155,
     "ItemName": "レッドソディ"
   },
   {
     "id": "",
     "recipeId": 24,
-    "recipeName": "にがりマーボー",
+    "recipeName": 22,
     "itemId": 154,
     "ItemName": "ブラックソディ"
   },
   {
     "id": "",
     "recipeId": 15,
-    "recipeName": "ミツラーメン",
+    "recipeName": 15,
     "itemId": 151,
     "ItemName": "パンヤめん"
   },
   {
     "id": "",
     "recipeId": 15,
-    "recipeName": "ミツラーメン",
+    "recipeName": 15,
     "itemId": 143,
     "ItemName": "キャベツ"
   },
   {
     "id": "",
     "recipeId": 15,
-    "recipeName": "ミツラーメン",
+    "recipeName": 15,
     "itemId": 152,
     "ItemName": "ホワイトソディ"
   },
   {
     "id": "",
     "recipeId": 16,
-    "recipeName": "エビチリリリ",
+    "recipeName": 19,
     "itemId": 135,
     "ItemName": "エビ"
   },
   {
     "id": "",
     "recipeId": 16,
-    "recipeName": "エビチリリリ",
+    "recipeName": 19,
     "itemId": 137,
     "ItemName": "トマト"
   },
   {
     "id": "",
     "recipeId": 16,
-    "recipeName": "エビチリリリ",
+    "recipeName": 19,
     "itemId": 155,
     "ItemName": "レッドソディ"
   },
   {
     "id": "",
     "recipeId": 17,
-    "recipeName": "おこげサンド",
+    "recipeName": 16,
     "itemId": 148,
     "ItemName": "ライス"
   },
   {
     "id": "",
     "recipeId": 17,
-    "recipeName": "おこげサンド",
+    "recipeName": 16,
     "itemId": 153,
     "ItemName": "タスクのにく"
   },
   {
     "id": "",
     "recipeId": 17,
-    "recipeName": "おこげサンド",
+    "recipeName": 16,
     "itemId": 150,
     "ItemName": "たまねぎ"
   },
   {
     "id": "",
     "recipeId": 17,
-    "recipeName": "おこげサンド",
+    "recipeName": 16,
     "itemId": 154,
     "ItemName": "ブラックソディ"
   },
   {
     "id": "",
     "recipeId": 18,
-    "recipeName": "スイートパフェ",
+    "recipeName": 20,
     "itemId": 142,
     "ItemName": "ミルク"
   },
   {
     "id": "",
     "recipeId": 18,
-    "recipeName": "スイートパフェ",
+    "recipeName": 20,
     "itemId": 157,
     "ItemName": "バナナ"
   },
   {
     "id": "",
     "recipeId": 18,
-    "recipeName": "スイートパフェ",
+    "recipeName": 20,
     "itemId": 156,
     "ItemName": "アマンゴ"
   },
   {
     "id": "",
     "recipeId": 18,
-    "recipeName": "スイートパフェ",
+    "recipeName": 20,
     "itemId": 158,
     "ItemName": "キウイ"
   },
   {
     "id": "",
     "recipeId": 18,
-    "recipeName": "スイートパフェ",
+    "recipeName": 20,
     "itemId": 152,
     "ItemName": "ホワイトソディ"
   },
   {
     "id": "",
     "recipeId": 19,
-    "recipeName": "ペスカトーレ",
+    "recipeName": 3,
     "itemId": 134,
     "ItemName": "パスタ"
   },
   {
     "id": "",
     "recipeId": 19,
-    "recipeName": "ペスカトーレ",
+    "recipeName": 3,
     "itemId": 135,
     "ItemName": "エビ"
   },
   {
     "id": "",
     "recipeId": 19,
-    "recipeName": "ペスカトーレ",
+    "recipeName": 3,
     "itemId": 136,
     "ItemName": "いか"
   },
   {
     "id": "",
     "recipeId": 19,
-    "recipeName": "ペスカトーレ",
+    "recipeName": 3,
     "itemId": 137,
     "ItemName": "トマト"
   },
   {
     "id": "",
     "recipeId": 20,
-    "recipeName": "ふわふわケーキ",
+    "recipeName": 6,
     "itemId": 149,
     "ItemName": "たまご"
   },
   {
     "id": "",
     "recipeId": 20,
-    "recipeName": "ふわふわケーキ",
+    "recipeName": 6,
     "itemId": 142,
     "ItemName": "ミルク"
   },
   {
     "id": "",
     "recipeId": 20,
-    "recipeName": "ふわふわケーキ",
+    "recipeName": 6,
     "itemId": 138,
     "ItemName": "キルマフルーツ"
   },
   {
     "id": "",
     "recipeId": 20,
-    "recipeName": "ふわふわケーキ",
+    "recipeName": 6,
     "itemId": 140,
     "ItemName": "いちご"
   },
   {
     "id": "",
     "recipeId": 21,
-    "recipeName": "クリームシチュー",
+    "recipeName": 14,
     "itemId": 131,
     "ItemName": "ベアのにく"
   },
   {
     "id": "",
     "recipeId": 21,
-    "recipeName": "クリームシチュー",
+    "recipeName": 14,
     "itemId": 142,
     "ItemName": "ミルク"
   },
   {
     "id": "",
     "recipeId": 21,
-    "recipeName": "クリームシチュー",
+    "recipeName": 14,
     "itemId": 145,
     "ItemName": "にんじん"
   },
   {
     "id": "",
     "recipeId": 21,
-    "recipeName": "クリームシチュー",
+    "recipeName": 14,
     "itemId": 144,
     "ItemName": "ポテト"
   },
   {
     "id": "",
     "recipeId": 21,
-    "recipeName": "クリームシチュー",
+    "recipeName": 14,
     "itemId": 150,
     "ItemName": "たまねぎ"
   },
   {
     "id": "",
     "recipeId": 22,
-    "recipeName": "ひやピリちゅうか",
+    "recipeName": 17,
     "itemId": 151,
     "ItemName": "パンヤめん"
   },
   {
     "id": "",
     "recipeId": 22,
-    "recipeName": "ひやピリちゅうか",
+    "recipeName": 17,
     "itemId": 149,
     "ItemName": "たまご"
   },
   {
     "id": "",
     "recipeId": 22,
-    "recipeName": "ひやピリちゅうか",
+    "recipeName": 17,
     "itemId": 153,
     "ItemName": "タスクのにく"
   },
   {
     "id": "",
     "recipeId": 22,
-    "recipeName": "ひやピリちゅうか",
+    "recipeName": 17,
     "itemId": 141,
     "ItemName": "きゅうり"
   },
   {
     "id": "",
     "recipeId": 22,
-    "recipeName": "ひやピリちゅうか",
+    "recipeName": 17,
     "itemId": 155,
     "ItemName": "レッドソディ"
   },
   {
     "id": "",
     "recipeId": 23,
-    "recipeName": "ホットボルシチ",
+    "recipeName": 21,
     "itemId": 159,
     "ItemName": "ビート"
   },
   {
     "id": "",
     "recipeId": 23,
-    "recipeName": "ホットボルシチ",
+    "recipeName": 21,
     "itemId": 143,
     "ItemName": "キャベツ"
   },
   {
     "id": "",
     "recipeId": 23,
-    "recipeName": "ホットボルシチ",
+    "recipeName": 21,
     "itemId": 144,
     "ItemName": "ポテト"
   },
   {
     "id": "",
     "recipeId": 23,
-    "recipeName": "ホットボルシチ",
+    "recipeName": 21,
     "itemId": 155,
     "ItemName": "レッドソディ"
   },
   {
     "id": "",
     "recipeId": 25,
-    "recipeName": "からおでん",
+    "recipeName": 23,
     "itemId": 149,
     "ItemName": "たまご"
   },
   {
     "id": "",
     "recipeId": 25,
-    "recipeName": "からおでん",
+    "recipeName": 23,
     "itemId": 147,
     "ItemName": "だいこん"
   },
   {
     "id": "",
     "recipeId": 25,
-    "recipeName": "からおでん",
+    "recipeName": 23,
     "itemId": 161,
     "ItemName": "こんにゃく"
   },
   {
     "id": "",
     "recipeId": 25,
-    "recipeName": "からおでん",
+    "recipeName": 23,
     "itemId": 155,
     "ItemName": "レッドソディ"
   },
   {
     "id": "",
     "recipeId": 26,
-    "recipeName": "ぴりじゃが",
+    "recipeName": 24,
     "itemId": 144,
     "ItemName": "ポテト"
   },
   {
     "id": "",
     "recipeId": 26,
-    "recipeName": "ぴりじゃが",
+    "recipeName": 24,
     "itemId": 150,
     "ItemName": "たまねぎ"
   },
   {
     "id": "",
     "recipeId": 26,
-    "recipeName": "ぴりじゃが",
+    "recipeName": 24,
     "itemId": 145,
     "ItemName": "にんじん"
   },
   {
     "id": "",
     "recipeId": 26,
-    "recipeName": "ぴりじゃが",
+    "recipeName": 24,
     "itemId": 155,
     "ItemName": "レッドソディ"
   },
   {
     "id": "",
     "recipeId": 27,
-    "recipeName": "しぶずし",
+    "recipeName": 25,
     "itemId": 148,
     "ItemName": "ライス"
   },
   {
     "id": "",
     "recipeId": 27,
-    "recipeName": "しぶずし",
+    "recipeName": 25,
     "itemId": 146,
     "ItemName": "まぐろ"
   },
   {
     "id": "",
     "recipeId": 27,
-    "recipeName": "しぶずし",
+    "recipeName": 25,
     "itemId": 135,
     "ItemName": "エビ"
   },
   {
     "id": "",
     "recipeId": 27,
-    "recipeName": "しぶずし",
+    "recipeName": 25,
     "itemId": 154,
     "ItemName": "ブラックソディ"
   },
   {
     "id": "",
     "recipeId": 28,
-    "recipeName": "しゃくねつカレー",
+    "recipeName": 26,
     "itemId": 153,
     "ItemName": "タスクのにく"
   },
   {
     "id": "",
     "recipeId": 28,
-    "recipeName": "しゃくねつカレー",
+    "recipeName": 26,
     "itemId": 145,
     "ItemName": "にんじん"
   },
   {
     "id": "",
     "recipeId": 28,
-    "recipeName": "しゃくねつカレー",
+    "recipeName": 26,
     "itemId": 144,
     "ItemName": "ポテト"
   },
   {
     "id": "",
     "recipeId": 28,
-    "recipeName": "しゃくねつカレー",
+    "recipeName": 26,
     "itemId": 148,
     "ItemName": "ライス"
   },
   {
     "id": "",
     "recipeId": 28,
-    "recipeName": "しゃくねつカレー",
+    "recipeName": 26,
     "itemId": 155,
     "ItemName": "レッドソディ"
   },
   {
     "id": "",
     "recipeId": 29,
-    "recipeName": "フルーツサンド",
+    "recipeName": 28,
     "itemId": 130,
     "ItemName": "ブレッド"
   },
   {
     "id": "",
     "recipeId": 29,
-    "recipeName": "フルーツサンド",
+    "recipeName": 28,
     "itemId": 140,
     "ItemName": "いちご"
   },
   {
     "id": "",
     "recipeId": 29,
-    "recipeName": "フルーツサンド",
+    "recipeName": 28,
     "itemId": 158,
     "ItemName": "キウイ"
   },
   {
     "id": "",
     "recipeId": 29,
-    "recipeName": "フルーツサンド",
+    "recipeName": 28,
     "itemId": 142,
     "ItemName": "ミルク"
   },
   {
     "id": "",
     "recipeId": 29,
-    "recipeName": "フルーツサンド",
+    "recipeName": 28,
     "itemId": 162,
     "ItemName": "パープルソディ"
   },
   {
     "id": "",
     "recipeId": 30,
-    "recipeName": "えいようドリンク",
+    "recipeName": 29,
     "itemId": 153,
     "ItemName": "タスクのにく"
   },
   {
     "id": "",
     "recipeId": 30,
-    "recipeName": "えいようドリンク",
+    "recipeName": 29,
     "itemId": 137,
     "ItemName": "トマト"
   },
   {
     "id": "",
     "recipeId": 30,
-    "recipeName": "えいようドリンク",
+    "recipeName": 29,
     "itemId": 139,
     "ItemName": "レモン"
   },
   {
     "id": "",
     "recipeId": 30,
-    "recipeName": "えいようドリンク",
+    "recipeName": 29,
     "itemId": 159,
     "ItemName": "ビート"
   },
   {
     "id": "",
     "recipeId": 30,
-    "recipeName": "えいようドリンク",
+    "recipeName": 29,
     "itemId": 162,
     "ItemName": "パープルソディ"
   },
   {
     "id": "",
     "recipeId": 31,
-    "recipeName": "ちからにくうどん",
+    "recipeName": 30,
     "itemId": 151,
     "ItemName": "パンヤめん"
   },
   {
     "id": "",
     "recipeId": 31,
-    "recipeName": "ちからにくうどん",
+    "recipeName": 30,
     "itemId": 148,
     "ItemName": "ライス"
   },
   {
     "id": "",
     "recipeId": 31,
-    "recipeName": "ちからにくうどん",
+    "recipeName": 30,
     "itemId": 131,
     "ItemName": "ベアのにく"
   },
   {
     "id": "",
     "recipeId": 31,
-    "recipeName": "ちからにくうどん",
+    "recipeName": 30,
     "itemId": 150,
     "ItemName": "たまねぎ"
   },
   {
     "id": "",
     "recipeId": 31,
-    "recipeName": "ちからにくうどん",
+    "recipeName": 30,
     "itemId": 162,
     "ItemName": "パープルソディ"
   },
   {
     "id": "",
     "recipeId": 32,
-    "recipeName": "おはこなべ",
+    "recipeName": 31,
     "itemId": 153,
     "ItemName": "タスクのにく"
   },
   {
     "id": "",
     "recipeId": 32,
-    "recipeName": "おはこなべ",
+    "recipeName": 31,
     "itemId": 146,
     "ItemName": "まぐろ"
   },
   {
     "id": "",
     "recipeId": 32,
-    "recipeName": "おはこなべ",
+    "recipeName": 31,
     "itemId": 136,
     "ItemName": "いか"
   },
   {
     "id": "",
     "recipeId": 32,
-    "recipeName": "おはこなべ",
+    "recipeName": 31,
     "itemId": 161,
     "ItemName": "こんにゃく"
   },
   {
     "id": "",
     "recipeId": 32,
-    "recipeName": "おはこなべ",
+    "recipeName": 31,
     "itemId": 147,
     "ItemName": "だいこん"
   },
   {
     "id": "",
     "recipeId": 32,
-    "recipeName": "おはこなべ",
+    "recipeName": 31,
     "itemId": 162,
     "ItemName": "パープルソディ"
   },
   {
     "id": "",
     "recipeId": 33,
-    "recipeName": "ポテトドリア",
+    "recipeName": 32,
     "itemId": 144,
     "ItemName": "ポテト"
   },
   {
     "id": "",
     "recipeId": 33,
-    "recipeName": "ポテトドリア",
+    "recipeName": 32,
     "itemId": 131,
     "ItemName": "ベアのにく"
   },
   {
     "id": "",
     "recipeId": 33,
-    "recipeName": "ポテトドリア",
+    "recipeName": 32,
     "itemId": 148,
     "ItemName": "ライス"
   },
   {
     "id": "",
     "recipeId": 33,
-    "recipeName": "ポテトドリア",
+    "recipeName": 32,
     "itemId": 142,
     "ItemName": "ミルク"
   },
   {
     "id": "",
     "recipeId": 33,
-    "recipeName": "ポテトドリア",
+    "recipeName": 32,
     "itemId": 133,
     "ItemName": "チーズ"
   },
   {
     "id": "",
     "recipeId": 33,
-    "recipeName": "ポテトドリア",
+    "recipeName": 32,
     "itemId": 162,
     "ItemName": "パープルソディ"
   },
   {
     "id": "",
     "recipeId": 34,
-    "recipeName": "マーボーカレー",
+    "recipeName": 33,
     "itemId": 148,
     "ItemName": "ライス"
   },
   {
     "id": "",
     "recipeId": 34,
-    "recipeName": "マーボーカレー",
+    "recipeName": 33,
     "itemId": 153,
     "ItemName": "タスクのにく"
   },
   {
     "id": "",
     "recipeId": 34,
-    "recipeName": "マーボーカレー",
+    "recipeName": 33,
     "itemId": 137,
     "ItemName": "トマト"
   },
   {
     "id": "",
     "recipeId": 34,
-    "recipeName": "マーボーカレー",
+    "recipeName": 33,
     "itemId": 138,
     "ItemName": "キルマフルーツ"
   },
   {
     "id": "",
     "recipeId": 34,
-    "recipeName": "マーボーカレー",
+    "recipeName": 33,
     "itemId": 160,
     "ItemName": "とうふ"
   },
   {
     "id": "",
     "recipeId": 34,
-    "recipeName": "マーボーカレー",
+    "recipeName": 33,
     "itemId": 162,
     "ItemName": "パープルソディ"
   },
   {
     "id": "",
     "recipeId": 35,
-    "recipeName": "スープスパ",
+    "recipeName": 34,
     "itemId": 134,
     "ItemName": "パスタ"
   },
   {
     "id": "",
     "recipeId": 35,
-    "recipeName": "スープスパ",
+    "recipeName": 34,
     "itemId": 145,
     "ItemName": "にんじん"
   },
   {
     "id": "",
     "recipeId": 35,
-    "recipeName": "スープスパ",
+    "recipeName": 34,
     "itemId": 150,
     "ItemName": "たまねぎ"
   },
   {
     "id": "",
     "recipeId": 35,
-    "recipeName": "スープスパ",
+    "recipeName": 34,
     "itemId": 131,
     "ItemName": "ベアのにく"
   },
   {
     "id": "",
     "recipeId": 35,
-    "recipeName": "スープスパ",
+    "recipeName": 34,
     "itemId": 162,
     "ItemName": "パープルソディ"
   },
   {
     "id": "",
     "recipeId": 36,
-    "recipeName": "ツナパエリア",
+    "recipeName": 35,
     "itemId": 148,
     "ItemName": "ライス"
   },
   {
     "id": "",
     "recipeId": 36,
-    "recipeName": "ツナパエリア",
+    "recipeName": 35,
     "itemId": 135,
     "ItemName": "エビ"
   },
   {
     "id": "",
     "recipeId": 36,
-    "recipeName": "ツナパエリア",
+    "recipeName": 35,
     "itemId": 136,
     "ItemName": "いか"
   },
   {
     "id": "",
     "recipeId": 36,
-    "recipeName": "ツナパエリア",
+    "recipeName": 35,
     "itemId": 146,
     "ItemName": "まぐろ"
   },
   {
     "id": "",
     "recipeId": 36,
-    "recipeName": "ツナパエリア",
+    "recipeName": 35,
     "itemId": 162,
     "ItemName": "パープルソディ"
   }
