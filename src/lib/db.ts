@@ -116,6 +116,7 @@ export async function getLocationSubEventsData(): Promise<locationSubEvents[]> {
 
 export type Recipes = {
   id: number;
+  no: number;
   recipeId: number;
   name: string;
   type: "normal" | "master";
